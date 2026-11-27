@@ -6,7 +6,7 @@ st.set_page_config(page_title = 'DashVacina', layout = 'wide')
 
 st.title('Dados sobre vacinação - Covid-19')
 
-df = pd.read_csv('/content/vacinacao_corrigido.csv')
+df = pd.read_csv('vacinacao_corrigido.csv')
 
 df['date'] = pd.to_datetime(df['date'])
 
