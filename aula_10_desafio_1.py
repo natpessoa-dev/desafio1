@@ -23,15 +23,3 @@ fig2 = px.pie(filtro1, values = 'people_fully_vaccinated', names = 'location', t
 fig2.show()
 
 st.plotly_chart(fig2, use_container_width=True)
-
-
-
-"""4. Acerca do painel, faça:
-a. Usando st.plotly_chart() garanta que todos os gráficos serão plotados no
-streamlit.
-b. Crie um repositório no Github chamado “desafio1” e insira todo código
-Python num arquivo chamado main.py
-c. Crie o arquivo “requirements.txt” com os nomes das bibliotecas usadas;
-d. Suba seu conjunto de dados para o Github;
-e. Link seu Github com o streamlit.io e visualize seu painel.
-"""
